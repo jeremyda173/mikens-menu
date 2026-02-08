@@ -40,7 +40,7 @@ export const products = [
     description: 'Cremoso puré de papas con un toque de aceite de trufa blanca.',
     price: 12,
     category: 'sides',
-    image: 'https://images.unsplash.com/photo-1623855244697-5d8fbe966589?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1707616954324-99c89a78a20d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     rating: 4.6
   },
   {
@@ -49,7 +49,7 @@ export const products = [
     description: 'Espárragos frescos asados con parmesano y limón.',
     price: 10,
     category: 'sides',
-    image: 'https://images.unsplash.com/photo-1550950158-d0d505211a29?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1590412200988-a436970781fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     rating: 4.5
   },
   {
